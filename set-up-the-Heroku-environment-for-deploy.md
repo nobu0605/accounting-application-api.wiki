@@ -10,4 +10,5 @@ you need to change to like this.
 https://qiita.com/beer_geek/items/6e4264db142745ea666f
 
 3.We need to set up Procfile. Otherwise we're gonna face 403 forbidden error  
+Home/Procfile  
 web: vendor/bin/heroku-php-apache2 public/
