@@ -1,5 +1,0 @@
-I'm using Laravel Framework 6.20.4.  
-But if I use that version, I can not install Laravel passport of the latest version.  
-So I installed 7.3.3 version.  
-`composer require laravel/passport:7.3.3`  
-https://stackoverflow.com/questions/58711707/composer-require-laravel-passport-not-working-in-laravel-5-8
