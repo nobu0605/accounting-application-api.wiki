@@ -11,3 +11,9 @@ https://stackoverflow.com/questions/58711707/composer-require-laravel-passport-n
 Laravel6 can't use `php artisan make:auth`.  
 solution
 https://qiita.com/rei67/items/d6d0f5f6e58edbb17c09
+
+***
+## Cors issue
+On the frontend, a network error occurred.  
+After I added fruitcake/laravel-cors middleware, it worked correctly.
+https://larapet.hinaloe.net/2020/03/05/laravel-cors/
