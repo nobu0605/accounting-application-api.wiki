@@ -13,5 +13,5 @@ https://github.com/exceedone/exment/issues/855
 I had to set up test DB port as `DB_PORT=${{ job.services.mysql.ports['3306'] }}`. 
 Also I had to set up MySQL configurations on CI/CD(laravel.yml).   
 ・https://crieit.net/posts/GitHub-Actions-MySQL-Laravel  
-・https://zenn.dev/nagi125/articles/194f26b5da6523561039  
+・https://zenn.dev/nagi125/articles/194f26b5da6523561039
 ・https://www.larajapan.com/2020/02/01/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%81%AE%E3%83%86%E3%82%B9%E3%83%88/
