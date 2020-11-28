@@ -17,3 +17,7 @@ https://qiita.com/rei67/items/d6d0f5f6e58edbb17c09
 On the frontend, a network error occurred.  
 After I added fruitcake/laravel-cors middleware, it worked correctly.  
 https://larapet.hinaloe.net/2020/03/05/laravel-cors/
+
+***
+## Return token to frontend
+https://blog.capilano-fw.com/?p=3745
