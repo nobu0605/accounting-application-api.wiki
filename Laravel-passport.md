@@ -5,6 +5,8 @@ So I installed 7.3.3 version.
 `composer require laravel/passport:7.3.3`  
 https://stackoverflow.com/questions/58711707/composer-require-laravel-passport-not-working-in-laravel-5-8
 
+***
+
 ## `php artisan make:auth` command for Laravel6.  
 Laravel6 can't use `php artisan make:auth`.  
 solution
