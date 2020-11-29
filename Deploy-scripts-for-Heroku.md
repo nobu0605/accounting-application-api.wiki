@@ -1,5 +1,8 @@
+## After deploy  
+composer install  
 `heroku run composer install`  
-
+  
+migration  
 `heroku run php artisan migrate`
 
 ## Not usual  
