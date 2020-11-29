@@ -6,7 +6,7 @@
 `heroku run php artisan passport:install`  
   
 Heroku login and generate passport key  
-`heroku ps:exec -a accounting-application-api`
+`heroku ps:exec -a accounting-application-api`  
 `php artisan passport:keys`  
   
 
