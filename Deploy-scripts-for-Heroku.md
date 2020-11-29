@@ -7,7 +7,7 @@
   
 Heroku login and generate passport key  
 https://github.com/laravel/passport/issues/267#issuecomment-392222152  
-`heroku ps:exec -a accounting-application-api`
+`heroku ps:exec -a accounting-application-api`  
 `php artisan passport:keys`  
   
 
