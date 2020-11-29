@@ -1,3 +1,4 @@
+## set up the Heroku environment for deploy
 1.set up the variables for Heroku  
 https://qiita.com/yukibe/items/5c1910e259ff4e6498db
 
@@ -12,3 +13,7 @@ https://qiita.com/beer_geek/items/6e4264db142745ea666f
 3.We need to set up Procfile. Otherwise we're gonna face 403 forbidden error  
 Home/Procfile  
 web: vendor/bin/heroku-php-apache2 public/
+
+***
+## Error log
+https://qiita.com/shin_moto/items/8e8ca6f8355df09ce827
