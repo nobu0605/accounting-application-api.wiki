@@ -19,7 +19,7 @@ web: vendor/bin/heroku-php-apache2 public/
 https://qiita.com/shin_moto/items/8e8ca6f8355df09ce827
 
 ***
-## Heroku login
+## Heroku Key path error
 If you faced this error  
 ` production.ERROR: Key path "file:///app/storage/oauth-private.key" does not exist or is not readable`   
 , you need to execute the below command.   
