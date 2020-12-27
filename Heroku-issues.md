@@ -16,7 +16,10 @@ web: vendor/bin/heroku-php-apache2 public/
 
 ***
 ## Error log
-https://qiita.com/shin_moto/items/8e8ca6f8355df09ce827
+https://qiita.com/shin_moto/items/8e8ca6f8355df09ce827  
+
+or  
+`heroku logs --tail`
 
 ***
 ## Heroku Key path error
