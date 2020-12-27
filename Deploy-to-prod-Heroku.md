@@ -5,7 +5,6 @@ composer install
 migration  
 `heroku run php artisan migrate`
 
-## Not usual  
 `heroku run php artisan passport:install`  
   
 Heroku login and generate passport key  
