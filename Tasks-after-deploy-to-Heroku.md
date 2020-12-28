@@ -17,3 +17,11 @@ https://github.com/laravel/passport/issues/267#issuecomment-392222152
   
 
 `heroku run php artisan passport:client --personal`
+
+***
+
+## Error log  
+https://qiita.com/shin_moto/items/8e8ca6f8355df09ce827  
+  
+or  
+heroku logs --tail  
