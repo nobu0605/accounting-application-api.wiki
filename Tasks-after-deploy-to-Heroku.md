@@ -2,13 +2,15 @@
 composer install  
 `heroku run composer install`  
   
-migration  
-`heroku run php artisan migrate`
+・migration  
+`heroku run php artisan migrate`  
+・rollback  
+`heroku run php artisan migrate:rollback`
   
-Laravel passport  
+・Laravel passport  
 `heroku run php artisan passport:install`  
   
-Heroku login and generate passport key  
+・Heroku login and generate passport key  
 https://github.com/laravel/passport/issues/267#issuecomment-392222152  
 `heroku ps:exec -a your_app_name`  
 `php artisan passport:keys`  
