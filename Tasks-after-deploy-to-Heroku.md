@@ -13,7 +13,7 @@ composer install
 ・Heroku login and generate passport key  
 https://github.com/laravel/passport/issues/267#issuecomment-392222152  
 `heroku ps:exec -a your_app_name`  
-`php artisan passport:keys`  
+※`php artisan passport:keys`  
   
 
 `heroku run php artisan passport:client --personal`
