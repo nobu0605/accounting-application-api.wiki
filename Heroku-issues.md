@@ -31,3 +31,8 @@ If you faced this error
 `php artisan passport:keys`  
   
 https://github.com/laravel/passport/issues/267#issuecomment-392222152
+
+***
+## The commands after deploy  
+We can add commands to Procfile.
+https://qiita.com/ProjectEuropa/items/33b1054674f117f27bdf
