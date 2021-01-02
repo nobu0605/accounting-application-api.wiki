@@ -6,3 +6,9 @@ Route::middleware('auth:api', 'throttle:60,1')->group(function () {
     Route::get('/', 'IndexController@index');  
 });  
 https://qiita.com/yamotuki/items/b96978f8e379e285ecb6  
+
+***
+## Naming  
+Routing  
+ex)financial-statement  
+https://takahashi-it.com/php/laravel-plural-words/
