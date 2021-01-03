@@ -12,3 +12,7 @@ https://stackoverflow.com/questions/60258824/how-to-add-group-by-to-eloquent-que
 ***
 ## Laravel 5.5 group by doesn't work - fixed  
 https://www.itsolutionstuff.com/post/laravel-55-group-by-doesnt-work-fixedexample.html
+
+***
+## If you want to sort by the date, you can use whereBetween.  
+https://pgmemo.tokyo/data/archives/1778.html
