@@ -1,4 +1,5 @@
-## How to use a instance inside a loop.  
+## How to use an instance inside a loop.  
+We have to use copy(). Otherwise it will be overwritten.  
 for ($i=0; $targetTerm < $endOfTerm; $i++) {　   
   $targetTerm = $fiscalStartDate->copy()->addMonth($i)->endOfMonth()->toDateString();  
 }　  
