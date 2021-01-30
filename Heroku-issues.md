@@ -40,7 +40,7 @@ https://qiita.com/ProjectEuropa/items/33b1054674f117f27bdf
 ***
 ## After 1 or 2 hours, the keys are deleted.  
 I had to do these things.  
-1. `php artisan vendor:publish --tag=passport-config`　  
+1.`php artisan vendor:publish --tag=passport-config`　  
 2.Set up private key and public key to heroku env.  
 https://github.com/laravel/passport/issues/267#issuecomment-620293730　  
 https://laravel.com/docs/5.8/passport#deploying-passport
